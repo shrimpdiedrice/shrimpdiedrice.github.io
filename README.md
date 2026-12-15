@@ -1,2 +1,5 @@
-# shrimpdiedrice.github.io
-testboi
+welcome to this TUFF website boi
+
+made by shrimpdiedrice boi
+
+ok boi
