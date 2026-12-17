@@ -1,1 +1,20 @@
 
+.text-image-container {
+  display: flex;
+  flex-direction: column; /* Stacks text on top, image underneath */
+  align-items: flex-start; /* Change to 'center' to center everything */
+  gap: 12px;
+  max-width: 600px;
+}
+
+.text-image-container p {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+}
+
+.text-image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
